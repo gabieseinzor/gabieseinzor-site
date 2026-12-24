@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@fontsource-variable/montserrat";
+
+@theme {
+  --font-sans: "Montserrat Variable", sans-serif;
+  --color-texte: #1C1C1C;
+  --color-gris: #555555;
+  --color-fond: #FFF8F5;
+  --color-bouton: #C23D06;
+  --color-lien: #A83400;
+  --radius-carte: 15px;
+  --radius-bouton: 40px;
+}
