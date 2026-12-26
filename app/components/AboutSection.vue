@@ -5,9 +5,11 @@
   >
     <img
       src="/gabie-seinzor-accompagnement-numerique-ariege.jpg"
+      width="968"
+      height="1210"
       alt="Gabrielle Seinzor, accompagnement numérique en Ariège"
       loading="lazy"
-      class="h-96 w-full rounded-carte object-cover object-top lg:h-full lg:min-h-120"
+      class="h-auto w-full self-start rounded-carte"
     />
 
     <div class="flex flex-col gap-4">
