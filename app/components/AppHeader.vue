@@ -79,9 +79,9 @@
 <script setup>
 const ouvert = ref(false);
 const liens = [
-  { nom: "Services", href: "#services" },
-  { nom: "Offres", href: "#offres" },
-  { nom: "À propos", href: "#apropos" },
-  { nom: "Contact", href: "#contact" },
+  { nom: "Services", href: "/#services" },
+  { nom: "Offres", href: "/#offres" },
+  { nom: "À propos", href: "/#apropos" },
+  { nom: "Contact", href: "/#contact" },
 ];
 </script>
