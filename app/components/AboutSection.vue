@@ -3,11 +3,12 @@
     id="apropos"
     class="mx-auto grid max-w-6xl gap-6 px-5 py-12 lg:grid-cols-[1fr_1.3fr] lg:gap-16 lg:px-20 lg:py-24"
   >
-    <div
-      class="flex h-64 items-center justify-center rounded-carte bg-peche font-semibold lg:h-auto lg:min-h-[480px]"
-    >
-      Ta photo ici
-    </div>
+    <img
+      src="/gabie-seinzor-accompagnement-numerique-ariege.jpg"
+      alt="Gabrielle Seinzor, accompagnement numérique en Ariège"
+      loading="lazy"
+      class="h-96 w-full rounded-carte object-cover object-top lg:h-full lg:min-h-120"
+    />
 
     <div class="flex flex-col gap-4">
       <h2 class="text-[1.625rem] font-bold leading-tight lg:text-4xl">
