@@ -1,13 +1,13 @@
 <template>
   <section
     id="services"
-    class="flex flex-col gap-8 px-5 py-12 lg:gap-12 lg:px-20 lg:py-24"
+    class="flex flex-col gap-6 px-5 py-12 lg:gap-12 lg:px-20 lg:py-24"
   >
     <div class="text-center">
-      <h2 class="mb-3 text-3xl font-bold leading-tight lg:text-4xl">
+      <h2 class="mb-2 text-[1.625rem] font-bold leading-tight lg:text-4xl">
         Comment je peux vous aider ?
       </h2>
-      <p class="text-[17px] text-gris">
+      <p class="text-base text-gris lg:text-[1.0625rem]">
         Services numériques à Pamiers et en Ariège
       </p>
     </div>
@@ -16,14 +16,14 @@
       <li
         v-for="service in services"
         :key="service.titre"
-        class="flex flex-col gap-4 rounded-carte border border-peche bg-fond p-6 lg:p-8"
+        class="flex flex-col gap-4 rounded-carte border border-peche bg-fond p-5 lg:p-8"
       >
         <span
           aria-hidden="true"
-          class="flex size-14 items-center justify-center rounded-full bg-white text-bouton shadow-sm"
+          class="flex size-12 items-center justify-center rounded-full bg-white text-bouton shadow-sm lg:size-14"
         >
           <svg
-            class="size-7"
+            class="size-6 lg:size-7"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
@@ -34,17 +34,20 @@
             <path :d="service.icone" />
           </svg>
         </span>
-        <h3 class="text-[22px] font-bold leading-snug">{{ service.titre }}</h3>
-        <p class="text-[17px] text-gris">{{ service.texte }}</p>
+        <h3 class="text-xl font-bold leading-snug lg:text-[1.375rem]">
+          {{ service.titre }}
+        </h3>
+        <p class="text-base text-gris lg:text-[1.0625rem]">
+          {{ service.texte }}
+        </p>
       </li>
     </ul>
 
     <a
       href="https://calendly.com/gabieseinzor/30min"
-      class="rounded-bouton bg-bouton px-8 py-4 text-center font-bold text-white transition-colors hover:bg-lien sm:self-center"
+      class="rounded-bouton bg-bouton px-5 py-3 text-center font-bold text-white hover:bg-lien sm:self-center lg:px-8 lg:py-4"
+      >Réserver un appel gratuit</a
     >
-      Réserver un appel gratuit
-    </a>
   </section>
 </template>
 

@@ -1,9 +1,16 @@
+<script setup lang="ts">
+import AboutSection from "./components/AboutSection.vue";
+</script>
+
 <template>
-  <main class="min-h-screen bg-white text-texte p-6">
+  <div class="bg-white text-texte">
     <AppHeader />
-    <HeroSection />
-    <MethodeSection />
-    <ServicesSection />
-    <OffresSection />
-  </main>
+    <main>
+      <HeroSection />
+      <MethodeSection />
+      <ServicesSection />
+      <OffresSection />
+      <AboutSection />
+    </main>
+  </div>
 </template>

@@ -3,16 +3,21 @@
 
 @theme {
   --font-sans: "Montserrat Variable", sans-serif;
-  --color-texte: #1c1c1c;
+  --color-texte: #1C1C1C;
   --color-gris: #555555;
-  --color-fond: #fff8f5;
-  --color-accent: #d6390a;
-  --color-peche: #f4dacd;
-  --color-bouton: #c23d06;
-  --color-lien: #a83400;
+  --color-fond: #FFF8F5;
+  --color-bouton: #C23D06;
+  --color-lien: #A83400;
+  --color-accent: #D6390A;
+  --color-peche: #F4DACD;
   --radius-carte: 15px;
   --radius-bouton: 40px;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
 :focus-visible {
   outline: 3px solid var(--color-lien);
   outline-offset: 3px;
