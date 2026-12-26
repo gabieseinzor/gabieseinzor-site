@@ -11,6 +11,9 @@ import AboutSection from "./components/AboutSection.vue";
       <ServicesSection />
       <OffresSection />
       <AboutSection />
+      <ContactSection />
     </main>
+    <AppFooter />
+    <BackToTop />
   </div>
 </template>
