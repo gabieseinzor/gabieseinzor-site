@@ -4,28 +4,30 @@
     class="flex flex-col gap-6 px-5 py-12 lg:gap-8 lg:px-20 lg:py-16"
   >
     <div class="text-center">
-      <h2 class="mb-2 text-3xl font-bold leading-tight lg:text-4xl">
+      <h2 class="mb-2 text-[1.625rem] font-bold leading-tight lg:text-4xl">
         Ma méthode
       </h2>
-      <p class="text-[17px]">
+      <p class="text-base lg:text-[1.0625rem]">
         Artisans, commerçants et associations à Pamiers et en Ariège : 4 étapes
         pour être visibles sur Google et
         <strong>choisis par vos clients</strong>
       </p>
     </div>
 
-    <ol class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+    <ol
+      class="mx-auto grid w-full max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6"
+    >
       <li
         v-for="(etape, i) in etapes"
         :key="etape.titre"
-        class="flex flex-col gap-3 rounded-carte border-t-6 border-accent bg-fond p-6"
+        class="flex flex-col gap-3 rounded-carte border-t-6 border-accent bg-fond p-5 lg:p-6"
       >
         <div class="flex items-center justify-between" aria-hidden="true">
           <span
-            class="flex size-14 items-center justify-center rounded-full bg-white text-bouton"
+            class="flex size-12 items-center justify-center rounded-full bg-white text-bouton lg:size-14"
           >
             <svg
-              class="size-7"
+              class="size-6 lg:size-7"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -36,19 +38,22 @@
               <path :d="etape.icone" />
             </svg>
           </span>
-          <span class="text-4xl font-extrabold text-lien">{{ i + 1 }}</span>
+          <span class="text-3xl font-extrabold text-lien lg:text-4xl">{{
+            i + 1
+          }}</span>
         </div>
-        <h3 class="text-[22px] font-bold leading-snug">{{ etape.titre }}</h3>
-        <p class="text-[17px]">{{ etape.texte }}</p>
+        <h3 class="text-xl font-bold leading-snug lg:text-[1.375rem]">
+          {{ etape.titre }}
+        </h3>
+        <p class="text-base lg:text-[1.0625rem]">{{ etape.texte }}</p>
       </li>
     </ol>
 
     <a
       href="https://calendly.com/gabieseinzor/30min"
-      class="rounded-bouton bg-bouton px-8 py-4 text-center font-bold text-white sm:self-center"
+      class="rounded-bouton bg-bouton px-5 py-3 text-center font-bold text-white hover:bg-lien sm:self-center lg:px-8 lg:py-4"
+      >Réserver un appel</a
     >
-      Réserver un appel
-    </a>
   </section>
 </template>
 
