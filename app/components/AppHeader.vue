@@ -1,5 +1,5 @@
 <template>
-  <header class="px-5 py-4 lg:px-20 lg:py-6" @keydown.esc="fermer">
+  <header class="px-5 py-4 lg:px-[max(5rem,calc((100%-72rem)/2))] lg:py-6" @keydown.esc="fermer">
     <div class="flex items-center justify-between gap-4">
       <NuxtLink to="/" @click="fermer">
         <img

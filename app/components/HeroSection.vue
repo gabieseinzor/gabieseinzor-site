@@ -2,7 +2,7 @@
   <section
     class="mx-3 overflow-hidden rounded-carte bg-fond px-5 pt-8 lg:mx-8 lg:px-12 lg:pt-12"
   >
-    <div class="grid gap-8 lg:grid-cols-2 lg:gap-12">
+    <div class="mx-auto grid max-w-6xl gap-8 lg:grid-cols-2 lg:gap-12">
       <div class="lg:self-center lg:pb-12">
         <p
           class="inline-flex flex-col rounded-carte bg-white px-5 py-2.5 text-sm font-bold text-lien sm:flex-row sm:gap-1 sm:rounded-bouton"
@@ -15,7 +15,7 @@
         <h1
           class="mt-5 text-[2rem] font-extrabold leading-tight sm:text-4xl lg:text-6xl"
         >
-          Le digital, à <span class="text-accent">votre rythme.</span>
+          Le digital, à <br> <span class="text-accent">votre rythme.</span>
         </h1>
 
         <p class="mt-5 max-w-xl text-base lg:text-lg">
@@ -47,7 +47,7 @@
         height="1200"
         alt="Gabrielle Seinzor, consultante digitale à Pamiers"
         fetchpriority="high"
-        class="h-auto w-full max-w-xl self-end justify-self-center"
+        class="h-auto w-full max-w-xl self-end justify-self-center lg:translate-x-[18%]"
       />
     </div>
   </section>
