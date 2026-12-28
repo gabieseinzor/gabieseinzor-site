@@ -132,9 +132,10 @@ const servicesOuvert = ref(false);
 const calendly = "https://calendly.com/gabieseinzor/30min";
 
 const services = [
-  { nom: "Tous les services", href: "/#services" },
-  { nom: "Être trouvé sur Google", href: "/visibilite-google" },
-];
+  { nom: 'Tous les services', href: '/#services' },
+  { nom: 'Être trouvé sur Google', href: '/visibilite-google' },
+  { nom: 'Avoir son site internet', href: '/site-internet' }
+]
 
 const liens = [
   { nom: "Offres", href: "/#offres" },
