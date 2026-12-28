@@ -4,7 +4,7 @@
     type="button"
     aria-label="Remonter en haut de la page"
     @click="remonter"
-    class="fixed right-4 bottom-4 z-50 flex size-12 items-center justify-center rounded-full bg-bouton text-white shadow-lg lg:hidden"
+    class="fixed right-4 bottom-4 z-50 flex size-12 items-center justify-center rounded-full bg-bouton text-white shadow-lg"
   >
     <svg
       aria-hidden="true"
