@@ -1,7 +1,7 @@
 <template>
   <section id="contact" class="bg-fond px-4 py-8 lg:px-20 lg:py-12">
     <div
-      class="mx-auto grid max-w-[960px] overflow-hidden rounded-carte bg-white shadow-xl lg:grid-cols-[2fr_3fr]"
+      class="mx-auto grid max-w-240 overflow-hidden rounded-carte bg-white shadow-xl lg:grid-cols-[2fr_3fr]"
     >
       <div class="flex flex-col gap-6 bg-accent p-6 text-white lg:p-8">
         <div>
