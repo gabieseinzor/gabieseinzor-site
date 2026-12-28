@@ -4,9 +4,11 @@
       v-for="offre in offres"
       :key="offre.nom"
       class="flex flex-col gap-4 rounded-carte p-6 lg:rounded-[20px] lg:p-7"
-      :class="offre.recommandee
-        ? 'border-4 border-bouton bg-fond shadow-xl lg:border-0 lg:bg-bouton lg:py-9 lg:text-white lg:shadow-bouton/35'
-        : 'border-2 border-[#E5E0DD] bg-white lg:my-7'"
+      :class="
+        offre.recommandee
+          ? 'border-4 border-bouton bg-fond shadow-xl lg:border-0 lg:bg-bouton lg:py-9 lg:text-white lg:shadow-bouton/35'
+          : 'border-2 border-[#E5E0DD] bg-white lg:my-7'
+      "
     >
       <p
         v-if="offre.recommandee"
@@ -14,11 +16,18 @@
       >
         ★ Recommandé
       </p>
+      <p
+        v-if="offre.type"
+        class="text-[13px] font-bold uppercase tracking-wide"
+      >
+        {{ offre.type }}
+      </p>
       <h3 class="text-[22px] font-bold">{{ offre.nom }}</h3>
       <p
         class="text-3xl font-extrabold leading-none text-lien lg:text-[40px]"
         :class="{ 'lg:text-5xl lg:text-white': offre.recommandee }"
       >
+        <span v-if="offre.prefixe" class="text-lg">{{ offre.prefixe }}</span>
         {{ offre.prix }}
       </p>
       <p>{{ offre.description }}</p>
@@ -28,7 +37,8 @@
             aria-hidden="true"
             class="font-extrabold text-bouton"
             :class="{ 'lg:text-white': offre.recommandee }"
-          >✓</span>
+            >✓</span
+          >
           <span>{{ point }}</span>
         </li>
       </ul>
@@ -48,6 +58,6 @@
 <script setup>
 defineProps({
   offres: { type: Array, required: true },
-  lien: { type: String, required: true }
-})
+  lien: { type: String, required: true },
+});
 </script>
